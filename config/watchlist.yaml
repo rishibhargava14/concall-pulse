@@ -1,0 +1,11 @@
+# Companies the watcher follows. `symbol` is the NSE symbol, `scrip_code` the BSE code.
+# Double-check a code on bseindia.com before adding a new company.
+companies:
+  - { name: HDFC Bank,            symbol: HDFCBANK,   scrip_code: "500180", sector: Banking }
+  - { name: ICICI Bank,           symbol: ICICIBANK,  scrip_code: "532174", sector: Banking }
+  - { name: Maruti Suzuki India,  symbol: MARUTI,     scrip_code: "532500", sector: Auto }
+  - { name: Sun Pharmaceutical,   symbol: SUNPHARMA,  scrip_code: "524715", sector: Pharma }
+  - { name: Dr. Reddy's Labs,     symbol: DRREDDY,    scrip_code: "500124", sector: Pharma }
+  - { name: Tata Consultancy,     symbol: TCS,        scrip_code: "532540", sector: IT }
+  - { name: Infosys,              symbol: INFY,       scrip_code: "500209", sector: IT }
+  - { name: Hindustan Unilever,   symbol: HINDUNILVR, scrip_code: "500696", sector: FMCG }

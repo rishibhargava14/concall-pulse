@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Concall Pulse</title>
+  <link rel="stylesheet" href="/app.css">
+</head>
+<body>
+  <header class="top">
+    <h1>Concall Pulse</h1>
+    <span id="conn" class="conn" data-state="connecting">connecting</span>
+  </header>
+  <main class="layout">
+    <nav id="companies" class="rail" aria-label="Companies"></nav>
+    <article id="reader" class="reader" aria-live="polite">
+      <p class="empty">Pick a company on the left. New summaries appear here the moment they are produced.</p>
+    </article>
+    <aside class="wire" aria-label="Live activity">
+      <h2>Live wire</h2>
+      <ol id="wire"></ol>
+    </aside>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
